@@ -1,0 +1,1 @@
+Это Wiki проекта SecureWP!
